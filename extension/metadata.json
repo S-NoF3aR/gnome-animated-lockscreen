@@ -1,0 +1,8 @@
+{
+  "uuid": "animated-lockscreen@local",
+  "name": "Animated Lock Screen",
+  "description": "Plays a looping video behind the lock screen, with a live design clock. Video: ~/.local/share/video-lockscreen/lockscreen.webm. Edit impl.js: changes apply on save, no logout needed.",
+  "shell-version": ["51"],
+  "session-modes": ["user", "unlock-dialog"],
+  "version": 1
+}
